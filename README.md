@@ -8,8 +8,7 @@ Hi everyone,
 This is an enhanced version of Tetris 26, originally created by Colin Hughes in 1997.
 Original source repository on GitHub: https://github.com/udibr/tetris26
 
-This new version, along with the original version, can be found here:
-https://github.com/meir3223/tetris26
+I have also included the original version here for historical reference.
 
 I made some significant bug fixes and gameplay additions, and I wanted to share the updated ROM with the AtariAge community!
 
